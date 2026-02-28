@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Un spatiu de aducere aminte - pastrarea memoriei celor dragi">
+  <title>In Memoriam — Un spatiu de aducere aminte</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕯</text></svg>">
+</head>
+<body>
+
+  <!-- Page Transition Overlay -->
+  <div id="page-transition"></div>
+
+  <!-- Particles -->
+  <div id="particles"></div>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html" class="nav-logo">
+      In Memoriam
+      <span>Amintiri pentru totdeauna</span>
+    </a>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-ornament">✦ ✦ ✦</div>
+    <h1>Cei pe care <em>nu-i uitam</em></h1>
+    <p class="hero-subtitle">Un spatiu de aducere aminte pentru cei dragi care ne-au parasit, dar traiesc vesnic in inimile noastre.</p>
+    <div class="hero-divider"></div>
+    <p class="hero-quote">
+      „Moartea nu inseamna stingere,<br>
+      ci ca lumina a trecut dincolo de orizont."
+    </p>
+  </section>
+
+  <!-- Persons Section -->
+  <section class="section" id="persoane">
+    <h2 class="section-title reveal">Amintiți <span>cu drag</span></h2>
+    <p class="section-subtitle reveal">Fiecare persoana are propria sa pagina cu poze, amintiri si cod QR</p>
+
+    <div class="persons-grid">
+
+      <!-- Card 1 - Exemplu -->
+      <a href="persons/ion-popescu.html" class="person-card reveal">
+        <div class="card-photo-wrapper">
+          <img src="assets/images/person1.jpg" alt="Ion Popescu" loading="lazy"
+               onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'%3E%3Crect fill=\'%2313131a\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' fill=\'%235a5446\' font-size=\'48\' text-anchor=\'middle\' dominant-baseline=\'middle\'%3E✦%3C/text%3E%3C/svg%3E'">
+          <div class="card-photo-overlay"></div>
+        </div>
+        <div class="card-body">
+          <div class="card-years">1940 — 2018</div>
+          <h3 class="card-name">Ion Popescu</h3>
+          <p class="card-excerpt">Un om cu suflet mare, tata devotat si bunic iubitor. A trait o viata plina de frumusete si a lasat in urma sa amintiri de nesters in inimile celor care l-au cunoscut.</p>
+        </div>
+        <div class="card-footer">
+          <span class="card-qr-hint">🔲 QR cod disponibil</span>
+          <span class="card-arrow">→</span>
+        </div>
+      </a>
+
+      <!-- Card 2 - Exemplu -->
+      <a href="persons/maria-ionescu.html" class="person-card reveal">
+        <div class="card-photo-wrapper">
+          <img src="assets/images/person2.jpg" alt="Maria Ionescu" loading="lazy"
+               onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'%3E%3Crect fill=\'%2313131a\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' fill=\'%235a5446\' font-size=\'48\' text-anchor=\'middle\' dominant-baseline=\'middle\'%3E✦%3C/text%3E%3C/svg%3E'">
+          <div class="card-photo-overlay"></div>
+        </div>
+        <div class="card-body">
+          <div class="card-years">1948 — 2022</div>
+          <h3 class="card-name">Maria Ionescu</h3>
+          <p class="card-excerpt">O femeie puternica si plina de caldura, mama si bunica extraordinara. Dragostea ei neconditionata a umplut casa si inimile tuturor celor din jur.</p>
+        </div>
+        <div class="card-footer">
+          <span class="card-qr-hint">🔲 QR cod disponibil</span>
+          <span class="card-arrow">→</span>
+        </div>
+      </a>
+
+      <!-- Card "Adauga persoana noua" -->
+      <div class="person-card reveal" style="display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:300px; border-style:dashed; cursor:default;">
+        <div style="font-size:3rem; color:var(--text-muted); margin-bottom:16px;">+</div>
+        <div style="font-family:'Playfair Display',serif; font-size:1.1rem; color:var(--text-muted); text-align:center; padding:20px;">
+          Adauga o noua<br>pagina memoriala
+        </div>
+        <div style="font-size:0.8rem; color:var(--text-muted); text-align:center; padding:0 32px 24px; line-height:1.6;">
+          Copiaza fisierul<br><code style="color:var(--gold-dim);">person-template.html</code><br>si completeaza datele
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- How QR works -->
+  <section class="section reveal" style="text-align:center; max-width:700px;">
+    <h2 class="section-title">Cum <span>functioneaza</span> QR?</h2>
+    <p class="section-subtitle" style="margin-bottom:32px;">Scaneaza codul cu telefonul la mormant sau la o intalnire de familie</p>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px,1fr)); gap:24px; text-align:left;">
+      <div style="background:var(--bg-card); border:1px solid var(--border); border-radius:12px; padding:24px;">
+        <div style="font-size:2rem; margin-bottom:12px;">🔲</div>
+        <div style="font-family:'Playfair Display',serif; color:var(--text-primary); margin-bottom:8px;">Printeaza QR</div>
+        <div style="font-size:0.85rem; color:var(--text-secondary);">Fiecare pagina are propriul cod QR unic</div>
+      </div>
+      <div style="background:var(--bg-card); border:1px solid var(--border); border-radius:12px; padding:24px;">
+        <div style="font-size:2rem; margin-bottom:12px;">📱</div>
+        <div style="font-family:'Playfair Display',serif; color:var(--text-primary); margin-bottom:8px;">Scaneaza</div>
+        <div style="font-size:0.85rem; color:var(--text-secondary);">Deschide camera telefonului si pointeaza spre cod</div>
+      </div>
+      <div style="background:var(--bg-card); border:1px solid var(--border); border-radius:12px; padding:24px;">
+        <div style="font-size:2rem; margin-bottom:12px;">🕯</div>
+        <div style="font-family:'Playfair Display',serif; color:var(--text-primary); margin-bottom:8px;">Amintiri</div>
+        <div style="font-size:0.85rem; color:var(--text-secondary);">Vede poze, biografie si aprinde o lumanare virtuala</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-ornament">✦</div>
+    <p>Amintirile nu mor niciodata &mdash; ele traiesc in noi</p>
+    <p style="margin-top:8px; font-size:0.75rem;">
+      Site facut cu drag &middot; <a href="https://pages.github.com" target="_blank">GitHub Pages</a>
+    </p>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightbox-img" src="" alt="">
+  </div>
+
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>

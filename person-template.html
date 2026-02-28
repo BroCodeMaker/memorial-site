@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- MODIFICA: titlul paginii -->
+  <meta name="description" content="In memoriam NUME_PERSOANA — amintiri si momente pretioase">
+  <title>NUME_PERSOANA — In Memoriam</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕯</text></svg>">
+</head>
+<body>
+
+  <div id="page-transition"></div>
+  <div id="particles"></div>
+
+  <nav>
+    <a href="../index.html" class="back-btn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+      Inapoi
+    </a>
+  </nav>
+
+  <!-- Hero cu fotografie de fundal -->
+  <section class="person-hero">
+    <!-- MODIFICA: schimba imaginea de fundal -->
+    <div class="person-hero-bg" style="background-image: url('../assets/images/person1.jpg');"></div>
+    <div class="person-hero-overlay"></div>
+    <div class="person-hero-content">
+      <!-- MODIFICA: anii de viata -->
+      <div class="person-born-died">1940 — 2018 &nbsp;·&nbsp; 78 de ani</div>
+      <!-- MODIFICA: numele -->
+      <h1 class="person-name">NUME PRENUME</h1>
+      <!-- MODIFICA: un citat sau descriere scurta -->
+      <p class="person-tagline">„Un om bun lasă în urmă lumina inimii sale."</p>
+    </div>
+  </section>
+
+  <!-- Continut principal -->
+  <div class="person-content">
+    <div class="content-grid">
+
+      <!-- Coloana stanga: biografie + timeline + galerie -->
+      <div class="content-main">
+
+        <!-- Biografie -->
+        <div class="bio-section reveal">
+          <h2>Povestea vietii</h2>
+          <div class="bio-text">
+            <!-- MODIFICA: scrie biografia -->
+            <p>
+              <strong>NUME PRENUME</strong> s-a nascut pe <strong>data</strong> in <strong>localitate</strong>,
+              intr-o familie de oameni harnici si cu suflet mare. Din copilarie a dat dovada de
+              <!-- continua cu povestea vietii -->
+            </p>
+            <p>
+              <!-- Paragraf 2 -->
+            </p>
+            <p>
+              <!-- Paragraf 3 - cum isi amintesc cei dragi de el/ea -->
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline -->
+        <div class="timeline reveal">
+          <h2>Momente importante</h2>
+
+          <!-- MODIFICA: adauga sau sterge eventi din viata persoanei -->
+          <div class="timeline-item">
+            <div class="timeline-year">1940</div>
+            <div class="timeline-line"><div class="timeline-dot"></div><div class="timeline-connector"></div></div>
+            <div class="timeline-body">
+              <h3>Nastere</h3>
+              <p>S-a nascut in data de ... in orasul/satul ...</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">196X</div>
+            <div class="timeline-line"><div class="timeline-dot"></div><div class="timeline-connector"></div></div>
+            <div class="timeline-body">
+              <h3>Casatorie</h3>
+              <p>S-a casatorit cu ... intr-o ceremonie frumoasa.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">197X</div>
+            <div class="timeline-line"><div class="timeline-dot"></div><div class="timeline-connector"></div></div>
+            <div class="timeline-body">
+              <h3>Familie</h3>
+              <p>A devenit parinte si s-a dedicat familiei cu toata inima.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2018</div>
+            <div class="timeline-line"><div class="timeline-dot"></div></div>
+            <div class="timeline-body">
+              <h3>Plecare</h3>
+              <p>A trecut in lumea celor drepti, lasand in urma amintiri nemuritoare.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Galerie foto -->
+        <div class="gallery-section reveal">
+          <h2>Amintiri in imagini</h2>
+          <div class="gallery-grid">
+            <!-- MODIFICA: inlocuieste cu pozele reale -->
+            <div class="gallery-item">
+              <img src="../assets/images/person1.jpg" alt="Amintire 1" loading="lazy">
+              <div class="gallery-overlay"></div>
+            </div>
+            <div class="gallery-item">
+              <img src="../assets/images/person1.jpg" alt="Amintire 2" loading="lazy">
+              <div class="gallery-overlay"></div>
+            </div>
+            <div class="gallery-item">
+              <img src="../assets/images/person1.jpg" alt="Amintire 3" loading="lazy">
+              <div class="gallery-overlay"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Coloana dreapta: sidebar -->
+      <div class="content-sidebar">
+
+        <!-- Poza portret -->
+        <div class="sidebar-card reveal">
+          <!-- MODIFICA: poza de portret -->
+          <img class="sidebar-photo" src="../assets/images/person1.jpg" alt="NUME PRENUME">
+          <div class="sidebar-info">
+            <!-- MODIFICA: informatii despre persoana -->
+            <div class="sidebar-info-row">
+              <span class="sidebar-info-label">Nascut/a</span>
+              <span class="sidebar-info-value">Data nasterii</span>
+            </div>
+            <div class="sidebar-info-row">
+              <span class="sidebar-info-label">Decedat/a</span>
+              <span class="sidebar-info-value">Data decesului</span>
+            </div>
+            <div class="sidebar-info-row">
+              <span class="sidebar-info-label">Localitate</span>
+              <span class="sidebar-info-value">Orasul / Satul</span>
+            </div>
+            <div class="sidebar-info-row">
+              <span class="sidebar-info-label">Familie</span>
+              <span class="sidebar-info-value">Sot/Sotie, copii</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- QR Code -->
+        <div class="qr-box reveal">
+          <h3>Cod QR</h3>
+          <p>Scaneaza pentru a deschide aceasta pagina pe orice telefon</p>
+          <div id="qrcode"></div>
+          <p class="qr-url"></p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Sectiunea de lumanari -->
+    <div class="tribute-section reveal">
+      <h2>Aprinde o lumanare</h2>
+      <p>In semn de respect si amintire</p>
+      <button class="candle-btn" id="candle-btn">🕯 Aprinde o lumanare</button>
+      <div class="candles-display" id="candles-display"></div>
+      <p class="candle-count" id="candle-count"></p>
+    </div>
+
+  </div>
+
+  <footer>
+    <div class="footer-ornament">✦</div>
+    <p>In memoria celor dragi care nu ne parasesc niciodata</p>
+    <p style="margin-top:8px; font-size:0.75rem;">
+      <a href="../index.html">← Inapoi la toate paginile</a>
+    </p>
+  </footer>
+
+  <div id="lightbox" class="lightbox">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightbox-img" src="" alt="">
+  </div>
+
+  <!-- QRCode.js library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script>
+    // MODIFICA: pune URL-ul real al paginii dupa deploy pe GitHub Pages
+    // Exemplu: https://USERNAME.github.io/memorial-site/persons/FISIER.html
+    const PAGE_URL = window.location.href;
+    generateQR('qrcode', PAGE_URL, 160);
+  </script>
+
+</body>
+</html>
